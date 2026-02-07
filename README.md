@@ -1,6 +1,6 @@
-# 🚦 Delhi Travel Time Prediction System
+# 🚦 Travel Time Prediction System
 
-This project predicts travel time using Delhi traffic data and machine learning.
+This project predicts travel time using traffic data and machine learning.
 
 ## 📌 Features
 - Distance (km)
